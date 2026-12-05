@@ -4,6 +4,9 @@
 > official `Konstruction` package. Releases are built by `.github/workflows/release.yml` from
 > `v*.*.*` tags. CKAN metadata lives in `ckan/metadata.json`.
 >
+> **Community Tech Tree.** `Konstruction_CTT.cfg` also puts the PAL robotics on offworldManufacturing, with the MKS
+> base parts they're used with, and the KonFabricator on nanolathing next to MKS's workshop and processors.
+>
 > **Cargo volumes.** Upstream's `Patches/EVAConstructionTweaks.cfg` gave every part without a stock
 > cargo module one, sized by mass (1 t = 3600 L). This fork drops it and depends on
 > [KSP_PartVolume](https://github.com/linuxgurugamer/KSP_PartVolume) instead, which sizes parts by their model's
